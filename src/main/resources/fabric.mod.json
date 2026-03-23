@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "knightfall",
+	"version": "${version}",
+	"name": "Knightfall",
+	"description": "This is a mod that add minutetech knightfall from altarsmp",
+	"authors": [
+		"Mazen"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/knightfall/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.mazen999.knightfall.Knightfall"
+		],
+		"fabric-datagen": [
+			"net.mazen999.knightfall.KnightfallDataGenerator"
+		],
+		"client": [
+			"net.mazen999.knightfall.KnightfallClient"
+		]
+	},
+	"mixins": [
+		"knightfall.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
